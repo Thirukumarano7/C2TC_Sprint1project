@@ -1,7 +1,6 @@
-package com.tnsif.customerserivce.service;
-import com.tnsif.customerserivce.entity.Customer;
-import com.tnsif.customerserivce.repository.CustomerRepository;
-
+package com.tnsif.customerservice.service;
+import com.tnsif.customerservice.entity.Customer;
+import com.tnsif.customerservice.repository.CustomerRepository;
 
 import jakarta.transaction.Transactional;
 import java.util.List;

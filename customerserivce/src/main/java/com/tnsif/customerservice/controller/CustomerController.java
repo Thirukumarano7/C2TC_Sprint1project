@@ -1,9 +1,10 @@
-package com.tnsif.customerserivce.controller;
+package com.tnsif.customerservice.controller;
 
 import java.util.List;
 import java.util.NoSuchElementException;
-import com.tnsif.customerserivce.entity.Customer;
-import com.tnsif.customerserivce.service.CustomerService;
+
+import com.tnsif.customerservice.entity.Customer;
+import com.tnsif.customerservice.service.CustomerService;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;

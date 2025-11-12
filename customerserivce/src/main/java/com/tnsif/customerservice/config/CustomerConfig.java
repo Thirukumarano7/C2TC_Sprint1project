@@ -1,4 +1,4 @@
-package com.tnsif.customerserivce.config;
+package com.tnsif.customerservice.config;
 
 
 import org.springframework.context.annotation.Configuration;

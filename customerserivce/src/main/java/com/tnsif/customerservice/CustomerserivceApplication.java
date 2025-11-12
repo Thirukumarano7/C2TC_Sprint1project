@@ -1,4 +1,4 @@
-package com.tnsif.customerserivce;
+package com.tnsif.customerservice;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

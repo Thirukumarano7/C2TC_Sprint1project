@@ -1,4 +1,4 @@
-	package com.tnsif.customerserivce.entity;
+	package com.tnsif.customerservice.entity;
 	
 	import jakarta.persistence.*;
 	
@@ -7,19 +7,20 @@
 	public class Customer {
 	
 		@Id
-		private int id;
+		@GeneratedValue(strategy = GenerationType.IDENTITY) 
+		private long id;
 		private String name;
-		private int orderId;
+		private String orderId;
 		private String phone;
 		private String email;
 		private String address;
 	    private String city;
 	
-		public Integer getId() {
+		public 	Long getId() {
 			return id;
 		}
 	
-		public void setId(Integer id) {
+		public void setId(Long id) {
 			this.id = id;
 		}
 	
@@ -47,11 +48,11 @@
 			this.phone = phone;
 		}
 	
-		public Integer getOrderId() {
+		public String getOrderId() {
 			return orderId;
 		}
 	
-		public void setOrderId(Integer orderId) {
+		public void setOrderId(String orderId) {
 			this.orderId = orderId;
 		}
 		
@@ -76,7 +77,7 @@
 		}
 		
 		
-		 public Customer(int id, String name, int orderId, String phone, String email,String address,String city) {
+		 public Customer(int id, String name, String orderId, String phone, String email,String address,String city) {
 			super();
 			this.id = id;
 			this.name = name;
